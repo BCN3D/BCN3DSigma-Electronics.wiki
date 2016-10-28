@@ -1,0 +1,1 @@
+Esta página explica el proceso de cargar el *Bootloader* en la placa Mainboard del conjunto BCN3D Electronics.
