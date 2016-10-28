@@ -35,6 +35,9 @@ Ahora ya podemos descargar el script para Unix y los archivos necesarios. Lo hac
 
 #### Cargar el Bootloader
 
+1. Conectar el cable USB de alimentación desde un puerto del ordenador hasta el conector tipo B de la placa electrónica. Se debe de iluminar un LED de color azul indicando que la placa dispone de 5V. 
+2. Conectar el otro cable USB desde otro puerto del ordenador hasta el conector del programador AVR ISP mkII. La luz del programador se debe de iluminar de color rojo. 
+
 El script ya viene preparado para instalar todas las herramientas necesarias de manera automática. La primera vez que lo ejecutes, escaneará tu lista de paquetes y te preguntará si quieres instalar los que te falten. Es necesario responder a todo con "y" para que el programa funcione correctamente. Además, si tienes conexión a internet, cada vez que lo ejecutes te preguntará si quieres actualizar el repositorio descargando la última actualización desde **GitHub**.
 
 Navegamos hasta el directorio:
@@ -44,7 +47,9 @@ Navegamos hasta el directorio:
 
 Una vez instalados todos los paquetes y actualizado el repositorio, el script pregunta que versión del `Firmware` se quiere cargar en la placa. Esto no importa para cargar el **Bootloader**, así que seleccionamos cualquiera. 
 
+A continuación aparecerá un menú del cual deberemos seleccionar la opción 1. Automaticamente se cargará el **Bootloader** en la placa. Aparecerán barras de progreso y cuando finalice, el LED naranja de la placa electrónica deberá parpadear con una frecuencia de un segundo. Esto indica que se ha cargado correctamente y que está lista para recibir el `Firmware`. 
 
+Podemos repetir el proceso infinitamente desconectando el USB y el terminal de 6 pines del programador y conectando una placa "virgen". Pulsamos 1 seguido de retorno y se volverá a cargar. El tiempo medio de carga por placa es de alrededor de los 20 segundos. 
 
 ### Sistemas Windows
 
