@@ -11,8 +11,59 @@ Cuando se ensambla el microcontrolador en la PCB su memoria está en blanco. Por
 
 ### Materiales necesarios:
 
-+ Ordenador: puede ser un PC pero es preferible linux
++ Ordenador: preferiblemente con un sistema operativo Linux/UNIX aunque también funciona en Windows. Es necesario disponer de una conexión a internet por lo menos la primera vez para descargar todas las dependencias en local. 
 + Repositorio con los archivos necesarios. Básicamente necesitamos el **Bootloader** [BCN3D-stk500boot.hex](https://github.com/BCN3D/BCN3D-Utilities/blob/master/Firmware%20uploader%20scripts/Files/BCN3D-stk500boot.hex).
-+ Programador AVR ISP mkII con su cable USB
++ Programador AVR ISP mkII con su cable USB.
 + Cable USB tipo B para alimentar la placa con 5V.
+
+
+## Instrucciones
+
+### Sistemas Linux / UNIX
+
+#### Preparar los archivos necesarios. 
+
+Nosotros utilizamos una Raspberry Pi exclusivamente para realizar esta función debido a su bajo coste y fácil transporte. En 5 minutos podemos mover todo el sistema a cualquier lugar. 
+
+Antes de nada, debes tener instalado `git`. Si no lo tienes instalado, simplemente abre un terminal y escribe:
+
+`sudo apt-get install git`
+
+Ahora ya podemos descargar el script para Unix y los archivos necesarios. Lo hacemos con el siguiente comando:
+
+`git clone https://github.com/bcn3d/bcn3d-utilities.git`
+
+#### Cargar el Bootloader
+
+El script ya viene preparado para instalar todas las herramientas necesarias de manera automática. La primera vez que lo ejecutes, escaneará tu lista de paquetes y te preguntará si quieres instalar los que te falten. Es necesario responder a todo con "y" para que el programa funcione correctamente. Además, si tienes conexión a internet, cada vez que lo ejecutes te preguntará si quieres actualizar el repositorio descargando la última actualización desde **GitHub**.
+
+Navegamos hasta el directorio:
+
+`cd ~/bcn3d-utilities/Firmware uploader scripts/Unix`
+`./FirmwareUploader.sh`
+
+Una vez instalados todos los paquetes y actualizado el repositorio, el script pregunta que versión del `Firmware` se quiere cargar en la placa. Esto no importa para cargar el **Bootloader**, así que seleccionamos cualquiera. 
+
+
+
+### Sistemas Windows
+
+#### Preparar los archivos necesarios. 
+
+Primero es necesario instalar todas las herramientas de desarrollo para la arquitectura AVR ya que no vienen con el sistema operativo por defecto. Nosotros recomendamos [WinAVR](https://sourceforge.net/projects/winavr/files/). Con este paquete se instalará el compilador, el programador y el depurador además de otros extras. 
+
+Para descargar el pequeño script de Windows y otros archivos necesarios, pulsar sobre [este enlace](https://github.com/BCN3D/BCN3D-Utilities/archive/master.zip). Seguidamente descomprimir. 
+
+#### Cargar el Bootloader
+
+Una vez instalado *WinAVR* y descomprimido el repositorio de *BCN3D-Utilities*, ya podemos empezar a cargar **Bootloaders**.
+
+1. Conectar el cable USB de alimentación desde un puerto del ordenador hasta el conector tipo B de la placa electrónica. Se debe de iluminar un LED de color azul indicando que la placa dispone de 5V. 
+2. Conectar el otro cable USB desde otro puerto del ordenador hasta el conector del programador AVR ISP mkII. La luz del programador se debe de iluminar de color rojo. 
+
+
+navegar hasta el directorio dentro del repositorio:
+
+`\\BCN3D-Utilities\Firmware uploader scripts\Windows`
+
 
