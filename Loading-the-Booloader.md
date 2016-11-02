@@ -86,4 +86,4 @@ The script asks you if you want to load the **Bootloader** or the **Firmware**.
 
 Type "B" and press enter. We make sure that everything is connected properly and press enter again.
 
-The process ends when the message appears on the screen. Returning to press enter we start the process.
+The process ends when the message appears on the screen. Returning to press enter we start the process all over again.
