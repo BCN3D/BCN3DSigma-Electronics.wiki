@@ -43,6 +43,9 @@ El script ya viene preparado para instalar todas las herramientas necesarias de 
 Navegamos hasta el directorio:
 
 `cd ~/bcn3d-utilities/Firmware uploader scripts/Unix`
+
+y ejecutamos:
+
 `./FirmwareUploader.sh`
 
 Una vez instalados todos los paquetes y actualizado el repositorio, el script pregunta que versión del `Firmware` se quiere cargar en la placa. Esto no importa para cargar el **Bootloader**, así que seleccionamos cualquiera. 
