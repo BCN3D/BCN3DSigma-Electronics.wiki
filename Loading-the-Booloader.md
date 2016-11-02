@@ -1,27 +1,23 @@
-This wiki page explains how to load the Bootloader on the BCN3D Electronics Mainboard.
+This wiki page explains how to load the **Bootloader** on the BCN3D Electronics Mainboard.
 
-Esta página explica el proceso de cargar el **Bootloader** en la placa Mainboard del conjunto BCN3D Electronics.
+The **Bootloader** is a small program at the beginning of the microcontroller's memory that allows to reprogram the flash memory via the serial port (USB). 
 
-El **Bootloader** es un pequeño programa al principio de la memoria del microcontrolador que permite reprogramar la memoria de programa a través del puerto serie (USB). 
+When the microcontroller is assembled in the PCB, it's memory is completely blank. For this reason it is necessary to use the specific manufacturer programmer to load the **Bootloader**. In our case, to load the microcontroller ATmega2560 is recommended using the AVR ISP mkII programmer. You can use more advanced programmers by Atmel or third parties, but this is the most inexpensive and easiest option.
 
-Cuando se ensambla el microcontrolador en la PCB su memoria está en blanco. Por este motivo es necesario utilizar el programador específico del fabricante para cargar el **Bootloader**. En este caso, para cargar el microcontrolador ATmega2560 es necesario emplear el programador AVR ISP mkII. Se pueden utilizar otros programadores más avanzados del fabricante Atmel o terceros, pero esta es la opción más económica y sencilla. 
-
-> Otro caso en el que puede ser útil volver a cargar el **Bootloader** es cuando la memoria del microcontrolador se corrompe y detectamos errores de funcionamiento. Esta carga volverá a reestablecer toda la memoria y puede solucionar algunos errores aleatorios. :exclamation: al cargar el **Bootloader** se eliminarán todas las variables y se borrará la información de la memoria no volátil EEPROM.
-
+> Another case that may be useful to reload the **Bootloader** is when the microcontroller memory is corrupted and malfunctions are detected. Reloading the **Bootloader** will reset all memory and can solve some random errors. :Exclamation: Loading the **Bootloader** will detele all variables and the information stored in the  non-volatile EEPROM memory.
 
 ***
 
-### Materiales necesarios:
+### List of Materials:
 
-+ Ordenador: preferiblemente con un sistema operativo Linux/UNIX aunque también funciona en Windows. Es necesario disponer de una conexión a internet por lo menos la primera vez para descargar todas las dependencias en local. 
-+ Repositorio con los archivos necesarios. Básicamente necesitamos el **Bootloader** [BCN3D-stk500boot.hex](https://github.com/BCN3D/BCN3D-Utilities/blob/master/Firmware%20uploader%20scripts/Files/BCN3D-stk500boot.hex).
-+ Programador AVR ISP mkII con su cable USB.
-+ Cable USB tipo B para alimentar la placa con 5V.
++ Computer: preferably with a Linux / UNIX operating system but also works on Windows. You must have an internet connection at least for the first time to download all dependencies locally.
++ Repository with all the files needed. Basically we need the custom **Bootloader** [BCN3D-stk500boot.hex](https://github.com/BCN3D/BCN3D-Utilities/blob/master/Firmware%20uploader%20scripts/Files/BCN3D-stk500boot.hex).
++ AVR ISP mkII programmer with its USB cable.
++ Another USB type B cable for powering the Board.
 
+## Instructions
 
-## Instrucciones
-
-## Conectando la placa 
+## Connecting the Board
 
 1. Conectar el cable USB de alimentación desde un puerto del ordenador hasta el conector tipo B de la placa electrónica. 
 Se debe de iluminar un LED de color azul indicando que la placa dispone de 5V y un LED de color naranja de forma fija.
