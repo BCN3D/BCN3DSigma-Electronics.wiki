@@ -78,12 +78,16 @@ Para descargar el pequeño script de Windows y otros archivos necesarios, pulsar
 
 Una vez instalado *WinAVR* y descomprimido el repositorio de *BCN3D-Utilities*, ya podemos empezar a cargar **Bootloaders**.
 
-1. Conectar el cable USB de alimentación desde un puerto del ordenador hasta el conector tipo B de la placa electrónica. Se debe de iluminar un LED de color azul indicando que la placa dispone de 5V. 
-2. Conectar el otro cable USB desde otro puerto del ordenador hasta el conector del programador AVR ISP mkII. La luz del programador se debe de iluminar de color rojo. 
-
-
-navegar hasta el directorio dentro del repositorio:
+navegar hasta el directorio dentro del repositorio recien descargado:
 
 `\\BCN3D-Utilities\Firmware uploader scripts\Windows`
+
+Ejecutar el script con click derecho -> ejecutar como administrador.
+
+El script te pregunta si quieres cargar el **Bootloader** o el **Firmware**. 
+
+Escribimos la tecla "B" y pulsamos enter. Nos aseguramos que todo está bien conectado y volvemos a presionar enter. 
+
+El proceso terminará cuando aparezca el mensaje en la pantalla. Volviendo a pulsar enter volvemos a empezar el proceso. 
 
 
