@@ -19,11 +19,24 @@ Cuando se ensambla el microcontrolador en la PCB su memoria está en blanco. Por
 
 ## Instrucciones
 
+## Conectando la placa 
+
+1. Conectar el cable USB de alimentación desde un puerto del ordenador hasta el conector tipo B de la placa electrónica. 
+Se debe de iluminar un LED de color azul indicando que la placa dispone de 5V y un LED de color naranja de forma fija.
+ 
+2. Conectar el otro cable USB desde otro puerto del ordenador hasta el conector del programador AVR ISP mkII. La luz del programador se debe de iluminar de color rojo. 
+
+3. Conectar el cable plano de 3x2 pines del programador AVR ISP mkII al puerto correspondiente junto al microcontrolador de la placa. El cable tiene polaridad. Si se conecta en la posición correcta, el LED del programador se iluminará en verde. En caso contrario, parpadeará de color naranja. 
+
+Alimentación de la Placa | Conexión Correcta | Conexión Incorrecta
+---|---|---
+![Conectando la placa al USB](https://github.com/BCN3D/BCN3DSigma-Electronics/blob/master/img/IMG_2490.GIF) | ![conectando el programador correctamente](https://github.com/BCN3D/BCN3DSigma-Electronics/blob/master/img/IMG_2491.GIF) | ![Conectando el programador incorrectamente](https://github.com/BCN3D/BCN3DSigma-Electronics/blob/master/img/IMG_2492.GIF)
+
 ### Sistemas Linux / UNIX
 
 #### Preparar los archivos necesarios. 
 
-Nosotros utilizamos una Raspberry Pi exclusivamente para realizar esta función debido a su bajo coste y fácil transporte. En 5 minutos podemos mover todo el sistema a cualquier lugar. 
+Nosotros utilizamos una Raspberry Pi exclusivamente para realizar esta función debido a su bajo coste y fácil transporte. En 5 minutos podemos mover todo el sistema a cualquier lugar. El proceso también se puede realizar con cualquier distribución *Linux*.
 
 Antes de nada, debes tener instalado `git`. Si no lo tienes instalado, simplemente abre un terminal y escribe:
 
@@ -34,9 +47,6 @@ Ahora ya podemos descargar el script para Unix y los archivos necesarios. Lo hac
 `git clone https://github.com/bcn3d/bcn3d-utilities.git`
 
 #### Cargar el Bootloader
-
-1. Conectar el cable USB de alimentación desde un puerto del ordenador hasta el conector tipo B de la placa electrónica. Se debe de iluminar un LED de color azul indicando que la placa dispone de 5V. 
-2. Conectar el otro cable USB desde otro puerto del ordenador hasta el conector del programador AVR ISP mkII. La luz del programador se debe de iluminar de color rojo. 
 
 El script ya viene preparado para instalar todas las herramientas necesarias de manera automática. La primera vez que lo ejecutes, escaneará tu lista de paquetes y te preguntará si quieres instalar los que te falten. Es necesario responder a todo con "y" para que el programa funcione correctamente. Además, si tienes conexión a internet, cada vez que lo ejecutes te preguntará si quieres actualizar el repositorio descargando la última actualización desde **GitHub**.
 
@@ -53,6 +63,8 @@ Una vez instalados todos los paquetes y actualizado el repositorio, el script pr
 A continuación aparecerá un menú del cual deberemos seleccionar la opción 1. Automaticamente se cargará el **Bootloader** en la placa. Aparecerán barras de progreso y cuando finalice, el LED naranja de la placa electrónica deberá parpadear con una frecuencia de un segundo. Esto indica que se ha cargado correctamente y que está lista para recibir el `Firmware`. 
 
 Podemos repetir el proceso infinitamente desconectando el USB y el terminal de 6 pines del programador y conectando una placa "virgen". Pulsamos 1 seguido de retorno y se volverá a cargar. El tiempo medio de carga por placa es de alrededor de los 20 segundos. 
+
+***
 
 ### Sistemas Windows
 
