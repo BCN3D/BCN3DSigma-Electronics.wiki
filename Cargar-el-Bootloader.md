@@ -62,7 +62,7 @@ Una vez instalados todos los paquetes y actualizado el repositorio, el script pr
 
 A continuación aparecerá un menú del cual deberemos seleccionar la opción 1. Automaticamente se cargará el **Bootloader** en la placa. Aparecerán barras de progreso y cuando finalice, el LED naranja de la placa electrónica deberá parpadear con una frecuencia de un segundo. Esto indica que se ha cargado correctamente y que está lista para recibir el `Firmware`. 
 
-Podemos repetir el proceso infinitamente desconectando el USB y el terminal de 6 pines del programador y conectando una placa "virgen". Pulsamos 1 seguido de retorno y se volverá a cargar. El tiempo medio de carga por placa es de alrededor de los 20 segundos. 
+Podemos repetir el proceso infinitamente desconectando el USB y el terminal de 6 pines del programador y conectando una placa "virgen". Pulsamos 1 seguido de retorno y se volverá a cargar. El tiempo medio de carga por placa es de alrededor de los 5 segundos. 
 
 ***
 
