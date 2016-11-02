@@ -19,20 +19,20 @@ When the microcontroller is assembled in the PCB, it's memory is completely blan
 
 ## Connecting the Board
 
-1. Conectar el cable USB de alimentación desde un puerto del ordenador hasta el conector tipo B de la placa electrónica. 
-Se debe de iluminar un LED de color azul indicando que la placa dispone de 5V y un LED de color naranja de forma fija.
+1. Connect the USB cable from a computer port to the Type B connector on the Mainboard. Like shown in the animations. 
+It must illuminate a blue LED indicating that the board has 5V and orange LED. Both LEDs must be fixed.
  
-2. Conectar el otro cable USB desde otro puerto del ordenador hasta el conector del programador AVR ISP mkII. La luz del programador se debe de iluminar de color rojo. 
+2. Connect the other USB cable from another port on the computer to the AVR ISP mkII programmer. Programmer light should illuminate red.
 
-3. Conectar el cable plano de 3x2 pines del programador AVR ISP mkII al puerto correspondiente junto al microcontrolador de la placa. El cable tiene polaridad. Si se conecta en la posición correcta, el LED del programador se iluminará en verde. En caso contrario, parpadeará de color naranja. 
+3. Connect the AVR ISP mkII programmer 3x2 pinned flat cable to the corresponding port next to the microcontroller. The cable has polarity. If connected in the correct position, the programmer LED will light green. Otherwise, it will flash orange.
 
-Alimentación de la Placa | Conexión Correcta | Conexión Incorrecta
+Powering the Board | Properly Connected | Wrong Connection
 ---|---|---
-![Conectando la placa al USB](https://github.com/BCN3D/BCN3DSigma-Electronics/blob/master/img/IMG_2490.GIF) | ![conectando el programador correctamente](https://github.com/BCN3D/BCN3DSigma-Electronics/blob/master/img/IMG_2491.GIF) | ![Conectando el programador incorrectamente](https://github.com/BCN3D/BCN3DSigma-Electronics/blob/master/img/IMG_2492.GIF)
+![Connecting the Board via USB](https://github.com/BCN3D/BCN3DSigma-Electronics/blob/master/img/IMG_2490.GIF) | ![Connecting the programmer correctly](https://github.com/BCN3D/BCN3DSigma-Electronics/blob/master/img/IMG_2491.GIF) | ![Connecting the programmer badly](https://github.com/BCN3D/BCN3DSigma-Electronics/blob/master/img/IMG_2492.GIF)
 
-### Sistemas Linux / UNIX
+### Linux / UNIX Systems
 
-#### Preparar los archivos necesarios. 
+#### Prepare the needed files 
 
 Nosotros utilizamos una Raspberry Pi exclusivamente para realizar esta función debido a su bajo coste y fácil transporte. En 5 minutos podemos mover todo el sistema a cualquier lugar. El proceso también se puede realizar con cualquier distribución *Linux*.
 
